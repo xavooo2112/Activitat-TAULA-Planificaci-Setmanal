@@ -1,0 +1,285 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f0f0f0;
+}
+
+.udi-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #E8ECCE;
+    border: 2px solid #000;
+}
+
+.main-header h1 {
+    text-align: center;
+    margin: 0;
+    padding: 10px;
+    font-size: 24px;
+    background-color: #fff;
+}
+
+.header-blue,
+.header-yellow,
+.header-orange {
+    text-align: center;
+    font-weight: bold;
+    padding: 5px;
+    border-top: 1px solid #000;
+    border-bottom: 1px solid #000;
+}
+
+.header-blue {
+    background-color: #60A5D6;
+    color: black;
+}
+
+.header-yellow {
+    background-color: #FCDF5C;
+}
+
+.header-orange {
+    background-color: #FFA500;
+}
+
+section {
+    border-bottom: 1px solid #000;
+}
+
+section:last-child {
+    border-bottom: none;
+}
+
+.competencia-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.area-item {
+    display: flex;
+    border-bottom: 1px solid #000;
+}
+
+.area-item:nth-last-child(1),
+.area-item:nth-last-child(2) {
+    border-bottom: none;
+}
+
+.area-item:nth-child(odd) {
+    border-right: 1px solid #000;
+}
+
+.area-label {
+    background-color: #60A5D6;
+    padding: 5px;
+    width: 40%;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+}
+
+.area-input {
+    background-color: #E8ECCE;
+    width: 60%;
+    min-height: 40px;
+}
+
+.metodologia-grid {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    background-color: #fff;
+}
+
+.met-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-right: 1px solid #000;
+    padding: 5px;
+    background-color: #FFFCDF;
+    font-size: 13px;
+    font-weight: bold;
+    min-height: 40px;
+}
+
+.met-item:last-child {
+    border-right: none;
+}
+
+.otra-metodologia {
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    background-color: #FFFCDF;
+    border-top: 1px solid #000;
+}
+
+.recursos-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+}
+
+.rec-item {
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid #000;
+}
+
+.rec-item:last-child {
+    border-right: none;
+}
+
+.rec-label {
+    background-color: #FFFCDF;
+    padding: 5px;
+    font-weight: bold;
+    border-bottom: 1px solid #000;
+    min-height: 30px;
+}
+
+.rec-space {
+    flex-grow: 1;
+    background-color: #E8ECCE;
+    min-height: 60px;
+}
+
+.zonas-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+}
+
+.zona {
+    padding: 5px;
+    text-align: center;
+    font-weight: bold;
+    border-right: 1px solid #000;
+    border-bottom: 1px solid #000;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.zona:last-child {
+    border-right: none;
+}
+
+.zona-interactua {
+    background-color: #FF66CC;
+}
+
+.zona-investiga {
+    background-color: #CC99FF;
+}
+
+.zona-desarrolla {
+    background-color: #FF0000;
+}
+
+.zona-crea {
+    background-color: #99CC00;
+}
+
+.zona-explora {
+    background-color: #FFFF00;
+}
+
+.zona-presenta {
+    background-color: #FF9900;
+}
+
+.zona-input {
+    border-right: 1px solid #000;
+    min-height: 100px;
+    background-color: #E8ECCE;
+}
+
+.zona-input:nth-child(12) {
+    border-right: none;
+}
+
+.otros-espacios {
+    border-top: 1px solid #000;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    background-color: #FFCC00;
+    min-height: 35px;
+}
+
+.contexto-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr) 1.5fr 1fr 2fr;
+    background-color: #FFCC00;
+}
+
+.ctx-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 5px;
+    border-right: 1px solid #000;
+    font-weight: bold;
+    font-size: 14px;
+    min-height: 35px;
+}
+
+.ctx-item:last-child {
+    border-right: none;
+}
+
+.custom-ctx {
+    justify-content: flex-start;
+}
+
+.label-text {
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.static-line {
+    flex-grow: 1;
+    border-bottom: 1px solid #000;
+    height: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #60A5D6;
+    border: 1px solid #000;
+    padding: 5px;
+    font-size: 14px;
+}
+
+td {
+    border: 1px solid #000;
+    height: 30px;
+    background-color: #E8ECCE;
+}
+
+.col-n {
+    width: 40px;
+}
+
+.col-fecha {
+    width: 80px;
+}
+
+.col-rol {
+    width: 100px;
+}
+
+.col-papel {
+    width: 150px;
+}
